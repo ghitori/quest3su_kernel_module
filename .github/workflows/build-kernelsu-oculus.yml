@@ -53,7 +53,7 @@ jobs:
           case "${{ inputs.device }}" in
             eureka)
               BRANCH=oculus-quest3-kernel-master
-              COMMIT=bbb8e0cff7f048bdf011ab3e7fd686886879d80f
+              COMMIT=6252af3ad20beb43a73d3fd39f6a58081af73aa4
               ;;
             panther)
               BRANCH=oculus-quest3s-kernel-master
